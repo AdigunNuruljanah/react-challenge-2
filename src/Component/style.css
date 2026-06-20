@@ -1,0 +1,25 @@
+body,html,#root{
+    height: 100%;
+    margin: 0;
+}
+.wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(20, 132, 237, 0.733);
+    flex-direction: column;
+    height: 100vh;
+}
+input{
+    width: 200px;
+    padding: 5px;
+    font-size: 20px;
+    border: 1px solid brown;
+}
+p{
+    font-size: 25px;
+    color: white;
+}
+.output{
+    width: 50px;
+}
